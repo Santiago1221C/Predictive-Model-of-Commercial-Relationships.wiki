@@ -1,1 +1,50 @@
-Welcome to the Sprint-0 wiki!
+# Welcome to the Sprint-0 wiki!
+
+## Problem Description and Software Solution
+
+Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. 
+
+## Importance of key customers in the Commercial Strategy
+
+### Key Customers and Revenue 
+Key Customers generate a large portion of the company's total revenue. company, ensuring its financial stability.
+
+### Customer loyalty 
+Maintaining the loyalty of key customers is critical to achieving a sustained growth in the competitive market.
+
+### Purchase volume 
+The constant purchase volume of key customers allows the company to Plan and expand your operations effectively.
+
+
+## Consecuences of the decrease in purchases in strategic customers
+
+### Impact on profitability 
+The reduction in purchases from strategic customers reduces the profits and affects the financial stability of the business.
+
+### Gaps in market share 
+Fewer purchases create room for competitors to win market share. 
+
+### Competitive weakening
+The decrease affects the competitive position and can reduce the leadership capacity in the sector.
+
+### Early detection of risks 
+Identifying these falls in time allows you to implement strategies to mitigate negative impacts.
+
+Considering the previous context, as a software solution we will make a model to predict and identify risks of customer departures because reduction of purchases in kilogrames
+
+
+
+# People and Roles
+
+### Scrum Master: Santiago Celis.
+### Developers and Tester: Juan Alberto Rodriguez, Tomás Echavarría and Nicolás Zapata Jurado.
+### Architect: José Manuel Carvajal.
+### UI/UX Designer: Santiago Celis. 
+
+
+# Target Audience
+
+
+# Interaction Process Description
+
+### User that train model works side by side with the user that makes model, both working at IT area. Sales Manager at Regional and National level are the interested people to watch product.
