@@ -10,5 +10,19 @@ To address this challenge, we will develop a machine learning model that helps d
 # Project people and roles
 <img width="1024" height="768" alt="Miembros Proyecto Integrador 2" src="https://github.com/user-attachments/assets/82e3974b-03df-451b-bb2b-d19596162a3c" />
 
+# Target audience and context
+
+
+
+# Description of the interaction process
+
+
+# Glossary of terms
+| Term | Definition |
+|---|---|
+| Dato 1 | Dato 2 |
+| Dato 1 | Dato 2 |
+| Dato 1 | Dato 2 |
+
 
 
