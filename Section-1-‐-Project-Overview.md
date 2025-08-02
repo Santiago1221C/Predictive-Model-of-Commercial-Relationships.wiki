@@ -55,5 +55,6 @@ Considering the previous context, as a software solution we will make a model to
 
 # Glossary Terms
 
-<img width="338" height="332" alt="image" src="https://github.com/user-attachments/assets/1b904a22-6d1f-43ea-bf3c-1ad65c11f5af" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d4299efc-85ea-4dcb-b73e-6050780c8baf" />
+
 
