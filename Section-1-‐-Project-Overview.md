@@ -2,7 +2,7 @@
 
 ## Problem Description and Software Solution
 
-Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. 
+Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. The problem to solve 
 
 ## Importance of key customers in the Commercial Strategy
 
@@ -30,7 +30,7 @@ The decrease affects the competitive position and can reduce the leadership capa
 ### Early detection of risks 
 Identifying these falls in time allows you to implement strategies to mitigate negative impacts.
 
-Considering the previous context, as a software solution we will make a model to predict and identify risks of customer departures because reduction of purchases in kilogrames
+Considering the previous context, as a software solution we will make a model to predict and identify risks of customer departures because reduction of purchases in kilogrames, where
 
 
 
