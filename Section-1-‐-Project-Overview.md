@@ -1,6 +1,6 @@
 # Welcome to the Sprint-0 wiki!
 
-## Problem Description and Software Solution
+## What problem are we solving?
 
 Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. The problem to solve 
 
@@ -30,16 +30,17 @@ The decrease affects the competitive position and can reduce the leadership capa
 ### Early detection of risks 
 Identifying these falls in time allows you to implement strategies to mitigate negative impacts.
 
+## What solution we have to this problem?
+
 Considering the previous context, as a software solution we will make a model to predict and identify risks of customer departures because reduction of purchases in kilogrames, where
 
 
 
 # People and Roles
 
-### Scrum Master: Santiago Celis.
-### Developers and Tester: Juan Alberto Rodriguez, Tomás Echavarría and Nicolás Zapata Jurado.
-### Architect: José Manuel Carvajal.
-### UI/UX Designer: Santiago Celis. 
+### Scrum Master & UI/UX designer: Santiago Celis.
+### Developers and Testers: Juan Alberto Rodriguez, Tomás Echavarría and Nicolás Zapata Jurado.
+### Architect: José Manuel Carvajal. 
 
 
 # Target Audience and Context
