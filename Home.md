@@ -42,7 +42,10 @@ Considering the previous context, as a software solution we will make a model to
 ### UI/UX Designer: Santiago Celis. 
 
 
-# Target Audience
+# Target Audience and Context
+
+<img width="721" height="421" alt="ContextDiagram drawio" src="https://github.com/user-attachments/assets/c2bb79e2-7f2d-41b7-9ad9-c12526c5fac0" />
+
 
 
 # Interaction Process Description
