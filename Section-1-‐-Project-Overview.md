@@ -2,7 +2,7 @@
 
 ## What problem are we solving?
 
-Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. The problem to solve 
+Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. The main issue is that these drops in activity are not always detected early, which makes it difficult for commercial teams to take actions retaining the client.
 
 ## Importance of key customers in the Commercial Strategy
 
