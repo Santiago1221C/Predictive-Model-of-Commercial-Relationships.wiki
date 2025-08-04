@@ -1,6 +1,6 @@
 # Section 1: Problem description and Software Solution
 
-## What problem are we solving?
+## 1.1 What problem are we solving?
 
 Grupo BIOS Company has notated that they has been lost clients because sales in kilograms have been declining. The main issue is that these drops in activity are not always detected early, which makes it difficult for commercial teams to take actions retaining the client.
 
@@ -36,24 +36,24 @@ Considering the previous context, as a software solution we will make a model to
 
 
 
-## People and Roles
+## 1.2. People and Roles
 
 ### Scrum Master & UI/UX designer: Santiago Celis.
 ### Developers and Testers: Juan Alberto Rodriguez, Tomás Echavarría and Nicolás Zapata Jurado.
 ### Architect: José Manuel Carvajal. 
 
 
-## Target Audience and Context
+## 1.3. Target Audience and Context
 
 <img width="721" height="421" alt="ContextDiagram drawio" src="https://github.com/user-attachments/assets/c2bb79e2-7f2d-41b7-9ad9-c12526c5fac0" />
 
 
 
-## Interaction Process Description
+## 1.4. Interaction Process Description
 
 ### User that train model works side by side with the user that makes model, both working at IT area. Sales Manager at Regional and National level are the interested people to watch product.
 
-## Glossary Terms
+## 1.5. Glossary Terms
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/550969d5-82ca-4b02-b116-f32a470d328e" />
 
