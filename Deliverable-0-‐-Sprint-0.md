@@ -1,4 +1,4 @@
-# Problem description and Software Solution
+# Section 1: Problem description and Software Solution
 
 ## What problem are we solving?
 
