@@ -148,7 +148,15 @@ The project usage is completely for business operations evaluation. The commerci
 
 ## Non-Functional Requirements
 
+### Efficiency
 
+Like customer, I want that the model developed has to be efficient managing real data.
+
+**Acceptance Criteria:**
+
+- The selected model must be one of the algorithms developed with Machine Learning.
+- The model has to have logic and usability within the Machine Learning environment.
+- The model must be tested to show its efficiency.
 
 ## Component Diagram
 
