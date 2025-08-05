@@ -11,7 +11,7 @@
 
 ### B. Entity relationship diagram
 
-<img width="1966" height="1061" alt="Diagrama entidad-relacion-p2 drawio" src="https://github.com/user-attachments/assets/2729d2f0-75bc-4d6b-90fb-50c8e597766e" />
+<img width="1966" height="861" alt="Diagrama entidad-relacion-p2 drawio" src="https://github.com/user-attachments/assets/2729d2f0-75bc-4d6b-90fb-50c8e597766e" />
 
 
 ## Non-Functional Requirements
