@@ -100,9 +100,19 @@ https://www.ibm.com/docs/en/watsonx/saas?topic=tutorials-predict-telecommunicati
 
 <img width="955" height="467" alt="image" src="https://github.com/user-attachments/assets/843f94f6-7b83-4cd5-8de0-7c2fa3029a4f" />
 
+Differentiation factor: It approaches the problem from a different perspective, in this case telecommunications, which broadens the number of concepts to be taken into account.
+
 https://help.salesforce.com/s/articleView?id=ind.comms_churn_predictions_for_communications_with_einstein_discovery.htm&type=5
 
 <img width="958" height="464" alt="image" src="https://github.com/user-attachments/assets/bae3a157-ab79-4be8-84ad-556d18101725" />
+
+Differentiation factor: It generates recommendations after making a prediction about customer churn, which is outside the scope of what we are looking to give to the project.
+
+https://www.retently.com/customer-experience/
+
+<img width="955" height="467" alt="image" src="https://github.com/user-attachments/assets/67ae149e-9768-4297-987a-3268fdf79288" />
+
+Differentiation factor: They sell their services to different companies, whereas our project focuses only on the BIOS group, which makes it somewhat more customised.
 
 
 
