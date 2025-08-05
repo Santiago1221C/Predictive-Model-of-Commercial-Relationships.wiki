@@ -108,7 +108,7 @@ https://help.salesforce.com/s/articleView?id=ind.comms_churn_predictions_for_com
 
 # Architecture Design
 
-<img width="1161" height="1532" alt="ArquitecturacapasP2 drawio" src="https://github.com/user-attachments/assets/23f3bf78-1149-43db-93cf-7c45a014b227" />
+<img width="700" height="700" alt="ArquitecturacapasP2 drawio" src="https://github.com/user-attachments/assets/23f3bf78-1149-43db-93cf-7c45a014b227" />
 
 
 
