@@ -1,5 +1,3 @@
-# Architecture Design
-
 ## Project Scope
 
 The Predictive Model for the evaluation of commercial relationships seeks to provide companies with the ability to strengthen client-to-customer relations, proactively minimizing the risk of losing important sales. The platform benefits commercial managers and teams as guidance as to what actions would benefit the company the most in an established commercial scene.
