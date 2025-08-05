@@ -18,4 +18,32 @@
 
 ## Component Diagram
 
+<img width="819" height="672" alt="componentesP2 drawio" src="https://github.com/user-attachments/assets/0658349d-812d-4979-b84a-b105d1ee346d" />
+
+
 ## Component Description
+
+### Components
+
+* Statistics: View of the graphs and charts of the client order history and data.
+
+* Entry Forms: View for order data entry.
+
+* Risk Panel: View of the risk factors of clients.
+
+* Prediction Model: Data processing model for 
+
+* Form Controller:
+
+* Chart/Graph Builder:
+
+* Order Database:
+
+* Prediction Database
+
+### Interfaces
+
+* HTTP
+
+* SQL
+
