@@ -139,7 +139,7 @@ The project usage is completely for business operations evaluation. The commerci
 ## Domain Modeling
 
 ### A. Layer Diagram
-<img width="841" height="1532" alt="ArquitecturacapasP2 drawio" src="https://github.com/user-attachments/assets/b191b640-6128-4e0f-9536-94fd3c30389e" />
+<img width="1161" height="1532" alt="ArquitecturacapasP2 drawio" src="https://github.com/user-attachments/assets/352c6547-19ed-4973-adc7-1f74a77f8929" />
 
 ### B. Entity relationship diagram
 
