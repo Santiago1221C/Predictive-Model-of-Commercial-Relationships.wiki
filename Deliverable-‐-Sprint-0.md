@@ -170,24 +170,33 @@ Estimated load:
 ## Non-Functional Requirements
 
 ## Front-end
+
 F1
 The user can switch between light and dark themes, and the preference is saved per session or in their profile.
+
 F2
 The main views (risk dashboard, statistics, forms) should load quickly.
+
 F3
 The application adapts to common screen sizes (mobile, tablet, desktop).
+
 F4
 Allow CSV data uploads and CSV exports of reports/predictions.
+
 F5
 Forms validate required fields before submitting; errors are displayed next to the field in understandable text. In the event of a server error, a notification with suggested action (retry/contact us) is displayed.
 
 ## Back-end
+
 B1
 Log important actions (data uploads, training, prediction generation, configuration changes).
+
 B2
 Sensitive identifiers (personal data) should be anonymized or masked where not needed.
+
 B3
 Users should authenticate and see only what is permitted based on their role (Boss, Manager).
+
 B4
 Log important actions (data uploads, training, prediction generation, configuration changes).
 
