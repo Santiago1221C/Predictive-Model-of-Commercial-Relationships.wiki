@@ -23,7 +23,8 @@ The project usage is completely for business operations evaluation. The commerci
 
 ### B. Entity relationship diagram
 
-<img width="1872" height="1292" alt="Diagrama entidad-relacion-completo drawio" src="https://github.com/user-attachments/assets/092cf6f1-60fd-49ff-b9c0-be54ef578663" />
+<img width="1872" height="1292" alt="Diagrama entidad-relacion-ingles drawio" src="https://github.com/user-attachments/assets/919ec149-7ad7-41c7-855f-9b226fd8c8bd" />
+
 
 
 ## Non-Functional Requirements
