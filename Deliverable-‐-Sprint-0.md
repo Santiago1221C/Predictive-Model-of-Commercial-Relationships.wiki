@@ -128,6 +128,12 @@ The given repository includes the web platform, the predictive model, data analy
 
 ## System Dimensions
 
+### Expected Users
+
+* The system is designed for internal teams or a limited set of external business partners.
+* An initial user base of 10 to 30 active users is expected during the first month.
+* Anticipated peak usage: 5–10 concurrent users.
+
 The project may be used by the following users:
 * National Sales Manager
 * Regional Sales Manager
@@ -135,6 +141,21 @@ The project may be used by the following users:
 * Commercial team
 
 The project usage is completely for business operations evaluation. The commercial clients/customers do not interact with the project.
+
+### Expected Requests per Second (RPS)
+
+* Due to the analytical nature of the platform, usage will be intermittent but may involve heavy processing during specific tasks.
+
+Estimated load:
+* 1–5 RPS under normal conditions.
+* Occasional peaks up to 10 RPS during high-usage periods.
+
+### Expected System Response Times
+
+* Dashboard load	< 1.5 seconds
+* Single ML prediction	< 2 seconds
+* Report generation (PDF)	< 15 seconds
+* CSV batch processing (100–1000 rows)	< 60 seconds
 
 ## Domain Modeling
 
