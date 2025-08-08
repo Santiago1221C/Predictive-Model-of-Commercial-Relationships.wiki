@@ -187,6 +187,9 @@ Allow CSV data uploads and CSV exports of reports/predictions.
 F5
 Forms validate required fields before submitting; errors are displayed next to the field in understandable text. In the event of a server error, a notification with suggested action (retry/contact us) is displayed.
 
+F6
+All buttons, forms, and graphics must follow a defined visual style to maintain consistency across the interface.
+
 ## Back-end
 
 B1
@@ -198,8 +201,7 @@ Sensitive identifiers (personal data) should be anonymized or masked where not n
 B3
 Users should authenticate and see only what is permitted based on their role (Boss, Manager).
 
-B4
-Log important actions (data uploads, training, prediction generation, configuration changes).
+
 
 
 
