@@ -164,7 +164,8 @@ Estimated load:
 
 ### B. Entity relationship diagram
 
-<img width="1872" height="1292" alt="Diagrama entidad-relacion-ingles drawio" src="https://github.com/user-attachments/assets/54823b0d-6771-4c8c-a864-1f02bce12bda" />
+
+<img width="1871" height="1291" alt="Diagrama entidad-relacion-p2 drawio (1)" src="https://github.com/user-attachments/assets/b7ebcbf5-b15d-4a77-ae24-dd3f6a9195bb" />
 
 
 
