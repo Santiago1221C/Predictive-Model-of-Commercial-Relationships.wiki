@@ -255,6 +255,10 @@ Like customer, I want that the model developed has to be efficient managing real
 ![Predictive Model First User Interface](https://github.com/user-attachments/assets/b7e547f8-7a1c-4c66-92c9-e117d68c4fc4)
 
 
+<img width="366" height="481" alt="Captura de pantalla 2025-07-31 161734" src="https://github.com/user-attachments/assets/5ad2f69f-2e42-4588-adb8-63e04777025d" />
+
+
+<img width="1895" height="944" alt="Captura de pantalla 2025-07-30 092454" src="https://github.com/user-attachments/assets/ff95020f-739f-4645-b879-f2465e486857" />
 
 
 
