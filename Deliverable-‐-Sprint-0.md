@@ -160,7 +160,7 @@ Estimated load:
 ## Domain Modeling
 
 ### A. Layer Diagram
-<img width="1161" height="1532" alt="ArquitecturacapasP2 drawio" src="https://github.com/user-attachments/assets/352c6547-19ed-4973-adc7-1f74a77f8929" />
+<img width="1546" height="2262" alt="arquitectura-actualizada drawio" src="https://github.com/user-attachments/assets/47a71343-502b-4e55-9510-76d9bf05be8d" />
 
 ### B. Entity relationship diagram
 
