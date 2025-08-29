@@ -17,3 +17,9 @@
 ### Are values ​​reflected in corporate culture?
 #### Customer-centric culture: The company demonstrates a customer-centric culture by prioritizing customers based on their business impact and suggesting tailored loyalty strategies to strengthen long-term relationships.
 #### Culture of continuous improvement and competitiveness: A culture that actively seeks to avoid competitive weakness and optimize business results through the implementation of advanced analytical tools is fostered.
+
+# Section 4: Product or service
+
+## 4.1 Product/Service description
+### Features and functionality description
+The product being developed is a machine learning model designed to generate alerts when a customer decreases the amount of products purchased or completely stops buying.
