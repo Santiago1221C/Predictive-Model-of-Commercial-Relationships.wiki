@@ -22,4 +22,14 @@
 
 ## 4.1 Product/Service description
 ### Features and functionality description
-The product being developed is a machine learning model designed to generate alerts when a customer decreases the amount of products purchased or completely stops buying.
+The service being developed is a predictive analytics solution designed to generate proactive alerts when customers exhibit a decline in product purchases or stop purchasing entirely. This service leverages a machine learning model to analyze historical customer purchase data and predict potential churn, empowering the company to take immediate action to retain valuable customers and optimize sales strategies.
+
+It also offers real-time visual alerts that managers across various departments can use to assess customer risk levels and implement personalized retention efforts. By integrating this service into existing workflows, the company can continuously monitor customer behavior, anticipate issues before they arise, and take strategic actions to prevent customer loss.
+### Key benefits for the customer
+* Early detection of at-risk customers: Proactively identifies customers who are likely to reduce or stop their purchases.
+* Data-driven decision-making: Provides managers with actionable insights through automatic alerts, enabling them to take swift and targeted actions
+* Enhanced customer retention: By focusing on high-risk customers, the service allows for personalized interventions, reducing churn and increasing customer loyalty.
+## 4.2 Value proposition
+The value proposition of the model lies in its ability to offer a proactive solution rather than a reactive one. Thanks to advanced predictive models, the company can anticipate drops in purchases and take action before customers leave the product or service. Additionally, by being a visual and intuitive tool, it allows managers to act quickly based on clear and easy-to-understand data.
+## 4.3 Product life cycle
+
