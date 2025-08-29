@@ -32,4 +32,10 @@ It also offers real-time visual alerts that managers across various departments 
 ## 4.2 Value proposition
 The value proposition of the model lies in its ability to offer a proactive solution rather than a reactive one. Thanks to advanced predictive models, the company can anticipate drops in purchases and take action before customers leave the product or service. Additionally, by being a visual and intuitive tool, it allows managers to act quickly based on clear and easy-to-understand data.
 ## 4.3 Product life cycle
-
+### Understanding the product/service life cycle
+The product life cycle is divided into several key stages, starting with the initial development of the predictive model and its implementation in the production environment. During the initial phase, the focus will be on data pre-processing, model training, and validation, followed by the integration with user interfaces to display the alerts.
+### Strategies for each stage
+* Development: Model validation and training will be critical to ensuring high prediction accuracy. Continuous testing will be conducted to improve model quality.
+* Implementation: Once the model is validated, it will be deployed in the visual alert system. During this phase, user interaction will be essential to ensure the product aligns with their needs.
+* Maintenance: Feedback mechanisms and regular model updates will be established to adapt to customer behavior changes and continuously improve the alerts generated.
+* Retirement or Evolution: In the long term, the integration of new technologies or models will be evaluated to improve the accuracy and adaptability of the system.
