@@ -16,25 +16,25 @@ The problem it solves is clear. The problem to be solved is the company's custom
 
 ## 1.2. Founders/Team Management
 
-Relevant experience of team
+### Relevant experience of team
 
 Grupo Bios Colombia is a leading agro-industrial company with over 70 years of experience in the country, focused on the animal and human nutrition sector and the production of safe, high-quality foods, from meat and chicken to plant-based proteins. It is considered the largest agro-industrial company in Colombia, standing out for its commitment to agricultural development and generating social impact through inclusion programs and support for vulnerable communities.
 
-History and Size
+### History and Size
 
-More than 70 years of history: The group has its roots in the Contegral company, born from a vision of discipline and commitment to the Colombian countryside, according to its official history.
+**More than 70 years of history**: The group has its roots in the Contegral company, born from a vision of discipline and commitment to the Colombian countryside, according to its official history.
 
-Leading agro-industrial company: Grupo Bios is the largest agro-industrial company in Colombia and among the largest in the country in terms of sales.
+**Leading agro-industrial company**: Grupo Bios is the largest agro-industrial company in Colombia and among the largest in the country in terms of sales.
 
-Main business areas
+### Main business areas
 
-Animal Nutrition: Through its ABS (cattle) and PIC (swine) companies, the group is a leader in animal nutrition and genetic improvement for meat and milk production.
+**Animal Nutrition**: Through its ABS (cattle) and PIC (swine) companies, the group is a leader in animal nutrition and genetic improvement for meat and milk production.
 
-Human Nutrition: It operates on various fronts, including the production of chicken (Friko and Pimpollo brands), eggs (Vigor brand), cold cuts (Lorenzano), and vegetable proteins, and is seeking to expand its offering to include fish and seafood.
+**Human Nutrition**: It operates on various fronts, including the production of chicken (Friko and Pimpollo brands), eggs (Vigor brand), cold cuts (Lorenzano), and vegetable proteins, and is seeking to expand its offering to include fish and seafood.
 
-Social Impact and Commitment
+### Social Impact and Commitment
 
-Rural Development: Grupo Bios's overriding purpose is "We nourish everyone by developing the Colombian countryside," seeking a positive impact on society.
+**Rural Development:** Grupo Bios's overriding purpose is "We nourish everyone by developing the Colombian countryside," seeking a positive impact on society.
 
 In 2016, the investors decided to respond to the challenges of a demanding, challenging, and opportunity-filled present with the creation of Grupo Bios. The organization's strategy is focused on actively participating in all stages of the protein chain, creating value for all its stakeholders. Therefore, as a higher purpose, it has reiterated its commitment to the development of the Colombian countryside to provide quality food for all. Grupo Bios has nearly 8,000 employees nationwide.
 
