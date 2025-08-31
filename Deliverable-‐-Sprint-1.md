@@ -29,19 +29,19 @@ The research conducted for this project is both deep and broad, combining intern
 ## Internal Scope (Depth):
 
 ⦁	Commercial Process Investigation: Analysis of how Grupo BIOS’ commercial teams currently detect and manage sales declines in key customers, including identification of operational blind spots.
-⦁	
+	
 ⦁	Lost Customer History: Forensic analysis of historical data to detect behavioral patterns that precede customer churn (purchase drops in kg/tons).
-⦁	
+
 ⦁	Data Audit: Evaluation of purchase order databases to assess completeness, consistency, and structure for training a predictive ML model.
-⦁	
+	
 ⦁	Definition of Risk: Clear criteria on what constitutes customer loss (e.g., 3 months without purchases, or a 50% reduction in volume).
 
 ## External Scope (Breadth):
 
 ⦁	Sectoral Reports: Updated studies from organizations such as ANDI, Ministry of Agriculture (MinAgriculture), FAO, and the World Bank.
-⦁	
+	
 ⦁	Industry Associations: Insights from Fenavi (poultry), Porkcolombia (swine), and Fedegán (cattle).
-⦁	
+	
 ⦁	Agro-industrial Trends: Growing demand for sustainable animal production, biotechnology adoption, and reduced use of antibiotics in livestock.
 
  ## 3.2Market Segmentation
@@ -53,41 +53,41 @@ Grupo BIOS’ market segmentation is precise and structured into four main dimen
 ### Geographic Segmentation
 
 ⦁	National coverage in Colombia, with regional projection in Latin America.
-⦁	
+
 ⦁	Stronger presence in agricultural and livestock-intensive regions: Coffee Axis, Antioquia, Llanos, and Valle del Cauca.
-⦁	
+	
 ⦁	Demographic / Business Segmentation
-⦁	
+	
 ⦁	Cattle producers (meat and dairy).
-⦁	
+
 ⦁	Poultry producers.
-⦁	
+	
 ⦁	Swine producers.
-⦁	
+	
 ⦁	Agricultural producers requiring bio-inputs.
 
 ### Behavioral Segmentation
 
 ⦁	Companies aiming to optimize animal productivity.
-⦁	
+	
 ⦁	Customers valuing sustainability and traceability.
-⦁	
+	
 ⦁	Producers focused on cost efficiency and operational performance.
 
 ### Psychographic Segmentation
 
 ⦁	Clients with a technological and innovative vision.
-⦁	
+	
 ⦁	Companies prioritizing animal welfare and environmental sustainability.
 
 ### Identification of Segments and Needs
 
 ⦁	Key Customers: Generate a significant share of Grupo BIOS’ revenue; their loyalty is vital for financial stability.
-⦁	
+	
 ⦁	National Sales Manager: Needs aggregated data and risk indicators for strategic decision-making.
-⦁	
+	
 ⦁	Regional Sales Manager: Requires actionable alerts to mitigate churn risks in specific regions.
-⦁	
+	
 ⦁	Commercial Team: Needs a simple, intuitive tool to prioritize customer visits and interventions.
 
 # Section 4: Product or service
