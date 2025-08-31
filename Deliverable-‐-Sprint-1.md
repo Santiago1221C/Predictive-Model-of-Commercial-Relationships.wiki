@@ -132,75 +132,102 @@ Grupo BIOS S.A.S. is a Colombian business holding company focused on the agro-in
 
 # Section 3: Market Analysis
 
-## 3.1 Market Research
+### 3.1 Market Research
 
-### Depth and Breadth of the Research
+## Depth and Breadth of the Research
 
-The research conducted for this project is both deep and broad, combining internal company data with external industry reports. It does not focus on generic market studies, but rather on the specific customers, processes, and data of Grupo BIOS, ensuring that the solution directly addresses the problem of client loss due to undetected purchase declines.
+The research conducted for this project combines both depth (internal analysis) and breadth (external analysis) to provide a comprehensive understanding of the market and the company’s challenges.
 
-## Internal Scope (Depth):
+## Internal Research (Depth):
 
-⦁	Commercial Process Investigation: Analysis of how Grupo BIOS’ commercial teams currently detect and manage sales declines in key customers, including identification of operational blind spots.
+⦁	Business Model & Operations: Grupo BIOS operates under the ESG (Environmental, Social, and Governance) framework, integrating sustainability, governance, and social responsibility into its core strategy.
 
-⦁	Lost Customer History: Forensic analysis of historical data to detect behavioral patterns that precede customer churn (purchase drops in kg/tons).
+⦁	Customer Data Analysis: Historical purchase orders (in kilograms per customer and date) allow the identification of purchase decline patterns and the financial impact of lost customers.
 
-⦁	Data Audit: Evaluation of purchase order databases to assess completeness, consistency, and structure for training a predictive ML model.
+⦁	Stakeholder Insights: Interviews with the National Sales Manager, Regional Managers, and IT/Data team provide perspectives on strategic priorities, customer risks, and data feasibility for predictive modeling.
 
-⦁	Definition of Risk: Clear criteria on what constitutes customer loss (e.g., 3 months without purchases, or a 50% reduction in volume).
+⦁	Problem Relevance: The research focuses on the clear and urgent business problem of customer loss, which directly threatens profitability and long-term competitiveness.
 
-## External Scope (Breadth):
+## External Research (Breadth):
 
-⦁	Sectoral Reports: Updated studies from organizations such as ANDI, Ministry of Agriculture (MinAgriculture), FAO, and the World Bank.
+⦁	Sector Studies and Reports: Up-to-date information from ANDI, Ministry of Agriculture (MinAgriculture), FAO, and the World Bank.
 
-⦁	Industry Associations: Insights from Fenavi (poultry), Porkcolombia (swine), and Fedegán (cattle).
+⦁	Industry Associations: Fenavi (poultry), Porkcolombia (swine), and Fedegán (cattle) provide updated insights into sector dynamics.
 
-⦁	Agro-industrial Trends: Growing demand for sustainable animal production, biotechnology adoption, and reduced use of antibiotics in livestock.
+## Agro-industrial Trends:
 
- ## 3.2Market Segmentation
+⦁	Demand for sustainable and antibiotic-free animal production.
 
-### Clarity of Segmentation
+⦁	Increased role of biotechnology and genetic improvement in livestock.
 
-Grupo BIOS’ market segmentation is precise and structured into four main dimensions:
+⦁	Growing consumer preference for high-quality, traceable proteins.
 
-### Geographic Segmentation
+### 3.12 Market segmentation
 
-⦁	National coverage in Colombia, with regional projection in Latin America.
+## Clarity in Market Segmentation
 
-⦁	Stronger presence in agricultural and livestock-intensive regions: Coffee Axis, Antioquia, Llanos, and Valle del Cauca.
+Grupo BIOS’ segmentation is clear, structured, and aligned with its business model, covering geographic, demographic, behavioral, and psychographic dimensions.
 
-⦁	Demographic / Business Segmentation
+## Geographic Segmentation
 
-⦁	Cattle producers (meat and dairy).
+⦁	National presence across Colombia, with growth potential in Latin America.
 
-⦁	Poultry producers.
+⦁	Stronger activity in agricultural regions: Coffee Axis, Antioquia, Llanos, Valle del Cauca.
 
-⦁	Swine producers.
+## Demographic / Business Segmentation
 
-⦁	Agricultural producers requiring bio-inputs.
+⦁	Cattle producers: Meat and dairy.
 
-### Behavioral Segmentation
+⦁	Poultry producers: Chicken and egg production.
 
-⦁	Companies aiming to optimize animal productivity.
+⦁	Swine producers: Pork farming.
 
-⦁	Customers valuing sustainability and traceability.
+⦁	Agricultural producers: Farmers using bio-inputs and biotechnology.
 
-⦁	Producers focused on cost efficiency and operational performance.
+⦁	End consumers: Colombian families purchasing through brands such as Friko, Campo Azul, Lorenzano, and Antillana.
 
-### Psychographic Segmentation
+⦁	Pet owners: Through brands like Mirringo, Ringo, Nutriss, and Filpo.
 
-⦁	Clients with a technological and innovative vision.
+## Behavioral Segmentation
 
-⦁	Companies prioritizing animal welfare and environmental sustainability.
+⦁	Producers seeking productivity optimization through nutrition and genetics.
+
+⦁	Clients valuing sustainability, traceability, and food safety.
+
+⦁	Companies concerned with cost efficiency and competitiveness.
+
+## Psychographic Segmentation
+
+⦁	Clients with a forward-looking and innovative mindset.
+
+⦁	Companies and consumers who prioritize animal welfare, sustainability, and ethical practices.
 
 ### Identification of Segments and Needs
 
-⦁	Key Customers: Generate a significant share of Grupo BIOS’ revenue; their loyalty is vital for financial stability.
+## Strategic Customers (Livestock & Poultry Producers):
 
-⦁	National Sales Manager: Needs aggregated data and risk indicators for strategic decision-making.
+⦁	Need reliable supply of nutrition, genetics, and biotechnology solutions to improve efficiency and profitability.
 
-⦁	Regional Sales Manager: Requires actionable alerts to mitigate churn risks in specific regions.
+⦁	Require predictive risk alerts to prevent disruptions in production.
 
-⦁	Commercial Team: Needs a simple, intuitive tool to prioritize customer visits and interventions.
+## End Consumers (Households):
+
+⦁	Demand high-quality, safe, and diverse food products.
+
+⦁	Increasing preference for traceability and sustainable practices in food production.
+
+## Pet Owners:
+
+⦁	Expect nutritious and trustworthy pet food brands that strengthen the bond with their animals.
+
+⦁	Internal Stakeholders:
+
+⦁	National Sales Manager: Needs aggregated insights and financial impact analysis.
+
+⦁	Regional Sales Managers: Require timely alerts to act proactively on client retention.
+
+⦁	Commercial Team: Needs an intuitive tool to prioritize high-risk customers and mitigate churn.
+
 
 # Section 4: Product or service
 
