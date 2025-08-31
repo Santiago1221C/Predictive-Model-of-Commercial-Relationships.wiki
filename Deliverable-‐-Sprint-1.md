@@ -48,7 +48,7 @@ The research conducted for this project is both deep and broad, combining intern
 
 ### Clarity of Segmentation
 
-Grupo BIOS’ market segmentation is precise and structured into four main dimensions:
+Grupo BIOS market segmentation is precise and structured into four main dimensions:
 
 ### Geographic Segmentation
 
