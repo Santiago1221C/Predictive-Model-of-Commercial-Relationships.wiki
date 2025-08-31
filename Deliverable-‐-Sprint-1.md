@@ -162,7 +162,7 @@ The research conducted for this project combines both depth (internal analysis) 
 
 ⦁	Growing consumer preference for high-quality, traceable proteins.
 
-### 3.12 Market segmentation
+### 3.2 Market segmentation
 
 ## Clarity in Market Segmentation
 
