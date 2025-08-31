@@ -44,7 +44,7 @@ The research conducted for this project is both deep and broad, combining intern
 	
 ⦁	Agro-industrial Trends: Growing demand for sustainable animal production, biotechnology adoption, and reduced use of antibiotics in livestock.
 
- ## 3.2Market Segmentation
+ ## 3.2 Market Segmentation
 
 ### Clarity of Segmentation
 
