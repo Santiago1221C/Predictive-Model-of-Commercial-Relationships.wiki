@@ -132,13 +132,13 @@ Grupo BIOS S.A.S. is a Colombian business holding company focused on the agro-in
 
 # Section 3: Market Analysis
 
-##3.1 Market Research
+## 3.1 Market Research
 
 ### Depth and Breadth of the Research
 
 The research conducted for this project is both deep and broad, combining internal company data with external industry reports. It does not focus on generic market studies, but rather on the specific customers, processes, and data of Grupo BIOS, ensuring that the solution directly addresses the problem of client loss due to undetected purchase declines.
 
-##Internal Scope (Depth):
+## Internal Scope (Depth):
 
 ⦁	Commercial Process Investigation: Analysis of how Grupo BIOS’ commercial teams currently detect and manage sales declines in key customers, including identification of operational blind spots.
 
@@ -148,7 +148,7 @@ The research conducted for this project is both deep and broad, combining intern
 
 ⦁	Definition of Risk: Clear criteria on what constitutes customer loss (e.g., 3 months without purchases, or a 50% reduction in volume).
 
-##External Scope (Breadth):
+## External Scope (Breadth):
 
 ⦁	Sectoral Reports: Updated studies from organizations such as ANDI, Ministry of Agriculture (MinAgriculture), FAO, and the World Bank.
 
