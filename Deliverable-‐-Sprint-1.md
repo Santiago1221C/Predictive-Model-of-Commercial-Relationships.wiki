@@ -132,13 +132,13 @@ Grupo BIOS S.A.S. is a Colombian business holding company focused on the agro-in
 
 # Section 3: Market Analysis
 
-### 3.1 Market Research
+## 3.1 Market Research
 
-## Depth and Breadth of the Research
+### Depth and Breadth of the Research
 
 The research conducted for this project combines both depth (internal analysis) and breadth (external analysis) to provide a comprehensive understanding of the market and the company’s challenges.
 
-## Internal Research (Depth):
+### Internal Research (Depth):
 
 ⦁	Business Model & Operations: Grupo BIOS operates under the ESG (Environmental, Social, and Governance) framework, integrating sustainability, governance, and social responsibility into its core strategy.
 
@@ -148,13 +148,13 @@ The research conducted for this project combines both depth (internal analysis) 
 
 ⦁	Problem Relevance: The research focuses on the clear and urgent business problem of customer loss, which directly threatens profitability and long-term competitiveness.
 
-## External Research (Breadth):
+### External Research (Breadth):
 
 ⦁	Sector Studies and Reports: Up-to-date information from ANDI, Ministry of Agriculture (MinAgriculture), FAO, and the World Bank.
 
 ⦁	Industry Associations: Fenavi (poultry), Porkcolombia (swine), and Fedegán (cattle) provide updated insights into sector dynamics.
 
-## Agro-industrial Trends:
+### Agro-industrial Trends:
 
 ⦁	Demand for sustainable and antibiotic-free animal production.
 
@@ -162,19 +162,19 @@ The research conducted for this project combines both depth (internal analysis) 
 
 ⦁	Growing consumer preference for high-quality, traceable proteins.
 
-### 3.2 Market segmentation
+## 3.2 Market segmentation
 
-## Clarity in Market Segmentation
+### Clarity in Market Segmentation
 
 Grupo BIOS’ segmentation is clear, structured, and aligned with its business model, covering geographic, demographic, behavioral, and psychographic dimensions.
 
-## Geographic Segmentation
+### Geographic Segmentation
 
 ⦁	National presence across Colombia, with growth potential in Latin America.
 
 ⦁	Stronger activity in agricultural regions: Coffee Axis, Antioquia, Llanos, Valle del Cauca.
 
-## Demographic / Business Segmentation
+### Demographic / Business Segmentation
 
 ⦁	Cattle producers: Meat and dairy.
 
@@ -188,7 +188,7 @@ Grupo BIOS’ segmentation is clear, structured, and aligned with its business m
 
 ⦁	Pet owners: Through brands like Mirringo, Ringo, Nutriss, and Filpo.
 
-## Behavioral Segmentation
+### Behavioral Segmentation
 
 ⦁	Producers seeking productivity optimization through nutrition and genetics.
 
@@ -196,27 +196,27 @@ Grupo BIOS’ segmentation is clear, structured, and aligned with its business m
 
 ⦁	Companies concerned with cost efficiency and competitiveness.
 
-## Psychographic Segmentation
+### Psychographic Segmentation
 
 ⦁	Clients with a forward-looking and innovative mindset.
 
 ⦁	Companies and consumers who prioritize animal welfare, sustainability, and ethical practices.
 
-### Identification of Segments and Needs
+## Identification of Segments and Needs
 
-## Strategic Customers (Livestock & Poultry Producers):
+### Strategic Customers (Livestock & Poultry Producers):
 
 ⦁	Need reliable supply of nutrition, genetics, and biotechnology solutions to improve efficiency and profitability.
 
 ⦁	Require predictive risk alerts to prevent disruptions in production.
 
-## End Consumers (Households):
+### End Consumers (Households):
 
 ⦁	Demand high-quality, safe, and diverse food products.
 
 ⦁	Increasing preference for traceability and sustainable practices in food production.
 
-## Pet Owners:
+### Pet Owners:
 
 ⦁	Expect nutritious and trustworthy pet food brands that strengthen the bond with their animals.
 
