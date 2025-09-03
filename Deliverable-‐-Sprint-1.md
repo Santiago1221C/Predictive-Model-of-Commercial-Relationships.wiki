@@ -239,6 +239,24 @@ Our solution addresses this need by providing a **daily to weekly risk assessmen
 What these users value most is **speed, reliability, and actionable insights**. They need the system to rapidly process large volumes of sales and order data, generate **risk factors for each client or product line**, and allow them to take timely preventive actions. By embedding this tool into their internal workflow, businesses can **secure their commercial stability and reduce the likelihood of losing key accounts**.  
 
 
+## # Competitor Analysis
+
+The **Predictive Model for the Evaluation of Commercial Relationships** is positioned in a space where companies currently rely on either large-scale management systems or manual processes. While alternatives exist, none are specialized in **predicting the risk of losing commercial relationships** through historical order data analysis and machine learning.  
+
+## Direct Competitors
+- **ERP and CRM systems (e.g., SAP, Microsoft Dynamics, Salesforce)**  
+  - **Strengths:** Comprehensive business management, strong integration, proven reliability.  
+  - **Weaknesses:** High cost, complex setup, and not designed to predict client attrition. Their analytics focus is on reporting past performance, not on preventing future losses.  
+
+- **Agricultural management platforms (e.g., AgroSoft, Feed Management Systems)**  
+  - **Strengths:** Industry-focused, capable of handling production, logistics, and client databases.  
+  - **Weaknesses:** Oriented toward production efficiency rather than **commercial relationship protection**. They lack predictive modeling and proactive risk factor generation.   
+
+## Our Differentiation
+Unlike existing solutions, our project focuses on **100% prevention of key commercial relationship loss** by leveraging historical order data (tons/month) and machine learning algorithms. The platform generates a **risk factor** for each client, visualized through **graphs and charts**, enabling commercial managers and teams to act proactively.  
+
+In addition to prediction, the platform provides an **entry form for new data input** and integrates seamlessly with the client order database. This ensures the system remains updated, relevant, and immediately actionable—offering **specialized predictive insights** that ERP, CRM, or BI tools cannot provide.  
+
 
 # Section 4: Product or service
 
