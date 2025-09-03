@@ -228,6 +228,17 @@ Grupo BIOS’ segmentation is clear, structured, and aligned with its business m
 
 ⦁	Commercial Team: Needs an intuitive tool to prioritize high-risk customers and mitigate churn.
 
+## 3.3 Target Clients
+
+Our target clients are **professional client and commercial managers** working in the **industrial, concentrated feed, and agricultural sector**. They are typically responsible for analyzing and managing a **single production plant or a network of plants**, supported by a commercial team. Their role is to **maintain and strengthen relationships with wholesale clients and store headquarters**, ensuring business continuity and growth.  
+
+These managers face a critical challenge: **minimizing the risk of losing commercial relationships**. Existing approaches require them to **manually review past orders** to detect declining client activity. However, with many clients ordering at different and irregular rates, this process becomes time-consuming, inconsistent, and prone to oversight.  
+
+Our solution addresses this need by providing a **daily to weekly risk assessment tool** that helps managers proactively act before a client relationship weakens. The platform is designed for use on their **work devices (laptops and desktop computers)**, where it can quickly analyze client, plant, or product line data.  
+
+What these users value most is **speed, reliability, and actionable insights**. They need the system to rapidly process large volumes of sales and order data, generate **risk factors for each client or product line**, and allow them to take timely preventive actions. By embedding this tool into their internal workflow, businesses can **secure their commercial stability and reduce the likelihood of losing key accounts**.  
+
+
 
 # Section 4: Product or service
 
