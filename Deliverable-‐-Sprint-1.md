@@ -288,7 +288,7 @@ This section details the strategic plan for implementing the "Customer Churn Ris
 
 The timeline is designed using an agile methodology, which allows for incremental feature delivery and quick adaptation to changes. The project is divided into five sprints, each with clear objectives and a set of specific user stories from our backlog.
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/0e405493-ee40-422c-80b4-808a2f558601" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/0e405493-ee40-422c-80b4-808a2f558601" />
 
 The timeline is **realistic and detailed**, and the sprint division ensures each deliverable is measurable and consistent with the project's progress.
 
