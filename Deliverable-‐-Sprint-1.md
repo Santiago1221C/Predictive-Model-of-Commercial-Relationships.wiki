@@ -282,17 +282,72 @@ The product life cycle is divided into several key stages, starting with the ini
 
 # Section 5: Implementation
 
-<html>
-<body>
-<!--StartFragment--><p>This section details the strategic plan for implementing the "Customer Churn Risk Analysis System." It covers the project timeline, defines key milestones, and outlines the necessary resource allocation.</p><hr><p></p><h3>Implementation Timeline</h3><p></p><p>The timeline is designed using an <b>agile methodology</b>, which allows for incremental feature delivery and quick adaptation to changes. The project is divided into five sprints, each with clear objectives and a set of specific user stories from our backlog.</p><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
-Sprint | Estimated Timeline | Main Objective | User Stories
--- | -- | -- | --
-Sprint 0 | Week 4 | Project and Backlog Definition | All user stories for the entire project are defined, prioritized, and added to the backlog.
-Sprint 1 | Weeks 8-9 | Foundations and Basic Analysis | US #1: As a user, I want to be able to upload historical sales data. <br> US #2: As a data analyst, I want the system to automatically detect key columns. <br> US #3: As a user, I want to aggregate purchases by customer and period. <br> US #4: As an analyst, I want to visualize a customer's purchase trend.
-Sprint 2 | Weeks 13-14 | Risk Detection and Initial Usability | US #5: As a sales manager, I want the system to alert me about customers with reduced purchases. <br> US #6: As an analyst, I want the system to train a Machine Learning model to predict churn. <br> US #7: As a manager, I want to see a list of customers with high churn risk. <br> US #8: As a user, I want an intuitive Command-Line Interface (CLI). <br> US #9: As an analyst, I want to see detailed reports of the model's performance. <br> US #10: As a user, I want to filter data by date range.
-Sprint 3 | Weeks 17-18 | Advanced Features and Optimization | US #11: As a user, I want to save and load analysis configurations. <br> US #12: As a manager, I want to export the list of at-risk customers to a CSV file. <br> US #13: As a developer, I want to improve code efficiency and performance. <br> US #14: As a user, I want to receive email alerts. <br> US #15: As a user, I want to manually tag customers to improve the model. <br> US #16: As a developer, I want to implement unit tests for all requirements.
-Sprint 4 | Weeks 21-22 | Final Touches and Deployment | All remaining user stories from the backlog will be implemented and tested. This phase includes final bug fixes, documentation, and preparation for deployment.
+This section details the strategic plan for implementing the "Customer Churn Risk Analysis System." It covers the project timeline, defines key milestones, and outlines the necessary resource allocation.
 
-</div><div _ngcontent-ng-c1560030668="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"><button _ngcontent-ng-c1560030668="" mat-button="" class="mdc-button mat-mdc-button-base mat-mdc-button mat-unthemed ng-star-inserted" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" jslog="184701;track:generic_click,impression;BardVeMetadataKey:[[&quot;r_e73d9763ec9b7867&quot;,&quot;c_2beb5df053b066b5&quot;,null,null,null,null,null,null,1,null,null,null,0]]"><span class="mat-mdc-button-persistent-ripple mdc-button__ripple"></span><span class="mdc-button__label"><span _ngcontent-ng-c1560030668="" class="export-sheets-button"><span _ngcontent-ng-c1560030668="" class="export-sheets-icon"><mat-icon _ngcontent-ng-c1560030668="" role="img" fonticon="drive_spreadsheet" class="mat-icon notranslate google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="drive_spreadsheet"></mat-icon></span><span _ngcontent-ng-c1560030668="">Exportar a Hojas de cálculo</span></span></span><span class="mat-focus-indicator"></span><span class="mat-mdc-button-touch-target"></span></button><!----><!----></div><!----></div><!----></table-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></div></div><p>The timeline is <b>realistic and detailed</b>, and the sprint division ensures each deliverable is measurable and consistent with the project's progress.</p><hr><p></p><h3>Key Project Milestones</h3><p></p><p>Milestones are control points that mark progress and the achievement of objectives. Each milestone is <b>measurable and achievable</b>, and its importance lies in the value it brings to the project.</p><ul><li><p><b>Milestone 1: Data Loading and Visualization Functional</b> (End of Sprint 1)</p><ul><li><p><b>Importance:</b> This establishes the project's foundation by demonstrating that the system can effectively process and present data.</p></li><li><p><b>Measurability:</b> Achieved when the data loading, aggregation, and visualization functions operate without errors, allowing users to perform the first analyses.</p></li></ul></li><li><p><b>Milestone 2: Risk Detection and ML Model Operational</b> (End of Sprint 2)</p><ul><li><p><b>Importance:</b> This is the core of the project. This milestone validates that the system can identify and predict churn risk, fulfilling the main objective.</p></li><li><p><b>Measurability:</b> Accomplished when the rule-based risk detection and the Random Forest model function correctly and provide logical predictive results.</p></li></ul></li><li><p><b>Milestone 3: Beta Version Ready for Testing</b> (End of Sprint 3)</p><ul><li><p><b>Importance:</b> This signals that the system is feature-complete and ready for the user feedback and testing phase.</p></li><li><p><b>Measurability:</b> Confirmed with the finalization of all functionalities, including data export and automation, as well as the implementation of code tests.</p></li></ul></li></ul><hr><p></p><h3>Required Resources</h3><p></p><p>The project's implementation requires the proper allocation of resources, which are justified based on their roles and the system's technological needs.</p><ul><li><p><b>Human Resources:</b></p><ul><li><p><b>Architect:</b> Defines the system's technical structure and design, ensuring it's scalable, maintainable, and robust.</p></li><li><p><b>Python Developers:</b> Implement the business logic, integrate Python libraries, and build the core system functionality.</p></li><li><p><b>Data Analyst/Data Scientist:</b> Focuses on developing and validating the Machine Learning model, performing feature engineering, and analyzing model accuracy.</p></li><li><p><b>UI/UX Designer:</b> While the interface is command-line (CLI) in this phase, this role is crucial to ensure the interaction is intuitive and the information is presented clearly for the end user.</p></li><li><p><b>Justification:</b> A multidisciplinary team ensures that all project aspects (from architecture to user experience) are handled by experts, guaranteeing a high-quality product.</p></li></ul></li><li><p><b>Software and Tools:</b></p><ul><li><p><b>Python 3.8+:</b> The project's main programming language, chosen for its versatility and the vast ecosystem of data science libraries.</p></li><li><p><b>Python Libraries (Pandas, NumPy, Matplotlib, Scikit-learn):</b> Essential tools for data manipulation, numerical analysis, visualization, and predictive modeling.</p></li><li><p><b>Version Control (Git and GitHub):</b> Fundamental for collaboration, change tracking, and managing user stories and the project board.</p></li><li><p><b>Integrated Development Environment (IDE):</b> A necessary tool for developers and the team to work efficiently.</p></li><li><p><b>Justification:</b> The selection of these software tools is based on their open-source nature, robustness in the data science field, and wide adoption.</p></li></ul></li><li><p><b>Hardware Resources:</b></p><ul><li><p><b>Desktop or Laptop Computers:</b> At least one per team member.</p></li><li><p><b>Justification:</b> The risk prediction system, being a local script that processes a CSV file, doesn't require specialized hardware like high-performance servers during the development phase.</p></li></ul></li></ul><!--EndFragment-->
-</body>
-</html>
+**Implementation Timeline**
+The timeline is designed using an agile methodology, which allows for incremental feature delivery and quick adaptation to changes. The project is divided into five sprints, each with clear objectives and a set of specific user stories from our backlog.
+
+<img width="263" height="239" alt="image" src="https://github.com/user-attachments/assets/0e405493-ee40-422c-80b4-808a2f558601" />
+
+The timeline is **realistic and detailed**, and the sprint division ensures each deliverable is measurable and consistent with the project's progress.
+
+## Key Project Milestones
+Milestones are control points that mark progress and the achievement of objectives. Each milestone is measurable and achievable, and its importance lies in the value it brings to the project.
+
+### Milestone 1: Data Loading and Visualization Functional (End of Sprint 1)
+
+**Importance:** This establishes the project's foundation by demonstrating that the system can effectively process and present data.
+
+**Measurability:** Achieved when the data loading, aggregation, and visualization functions operate without errors, allowing users to perform the first analyses.
+
+### Milestone 2: Risk Detection and ML Model Operational (End of Sprint 2)
+
+**Importance:** This is the core of the project. This milestone validates that the system can identify and predict churn risk, fulfilling the main objective.
+
+**Measurability:** Accomplished when the rule-based risk detection and the Random Forest model function correctly and provide logical predictive results.
+
+### Milestone 3: Beta Version Ready for Testing (End of Sprint 3)
+
+**Importance:** This signals that the system is feature-complete and ready for the user feedback and testing phase.
+
+**Measurability:** Confirmed with the finalization of all functionalities, including data export and automation, as well as the implementation of code tests.
+
+## Required Resources
+The project's implementation requires the proper allocation of resources, which are justified based on their roles and the system's technological needs.
+
+### Human Resources:
+
+**Architect:** Defines the system's technical structure and design, ensuring it's scalable, maintainable, and robust.
+
+**Python Developers:** Implement the business logic, integrate Python libraries, and build the core system functionality.
+
+**Data Analyst/Data Scientist:** Focuses on developing and validating the Machine Learning model, performing feature engineering, and analyzing model accuracy.
+
+**UI/UX Designer:** While the interface is command-line (CLI) in this phase, this role is crucial to ensure the interaction is intuitive and the information is presented clearly for the end user.
+
+### Justification: A multidisciplinary team ensures that all project aspects (from architecture to user experience) are handled by experts, guaranteeing a high-quality product.
+
+## Software and Tools:
+
+**Python 3.8+:** The project's main programming language, chosen for its versatility and the vast ecosystem of data science libraries.
+
+**Python Libraries (Pandas, NumPy, Matplotlib, Scikit-learn):** Essential tools for data manipulation, numerical analysis, visualization, and predictive modeling.
+
+**Version Control (Git and GitHub):** Fundamental for collaboration, change tracking, and managing user stories and the project board.
+
+**Integrated Development Environment (IDE):** A necessary tool for developers and the team to work efficiently.
+
+**Justification:** The selection of these software tools is based on their open-source nature, robustness in the data science field, and wide adoption.
+
+### Hardware Resources:
+
+**Desktop or Laptop Computers:** At least one per team member.
+
+**Justification:** The risk prediction system, being a local script that processes a CSV file, doesn't require specialized hardware like high-performance servers during the development phase.
+
+
+
+
+
+
+
