@@ -346,7 +346,9 @@ The project's implementation requires the proper allocation of resources, which 
 
 **Justification:** The risk prediction system, being a local script that processes a CSV file, doesn't require specialized hardware like high-performance servers during the development phase.
 
-
+# Functional Test Case Design
+## Testing
+- [Testing requirement 3 and 4](https://docs.google.com/document/d/1B6JXsguph6AGnO4h3u-URQCiN5Ozq9mUJek7eE6xBZI/edit?usp=sharing)
 
 
 
