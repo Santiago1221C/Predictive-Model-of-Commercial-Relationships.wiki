@@ -1,7 +1,7 @@
 # Section 1: Executive Resume
 
 ## 1.1 Business Description
-This project focuses on the development of a **predictive risk analysis model** powered by Machine Learning, using the Random Forest algorithm as its core engine. The platform’s value proposition lies in anticipating potential financial and operational risks, providing organizations with an intelligent tool to strengthen decision-making, reduce uncertainty, and minimize losses. It addresses the challenge companies face when handling large volumes of data without advanced predictive systems.
+This project focuses on the development of a **predictive risk analysis model** powered by Machine Learning, using the Random Forest algorithm as its core engine. The platform’s value proposition lies in anticipating potential customers loss risks, providing organizations with an intelligent tool to strengthen decision-making, reduce uncertainty, and minimize losses. It addresses the challenge companies face when handling large volumes of data without advanced predictive systems.
 
 ## 1.2. Founders/Team Management
 
