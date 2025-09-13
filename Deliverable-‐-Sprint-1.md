@@ -272,7 +272,32 @@ The project's implementation requires the proper allocation of resources, which 
 ## Testing
 - [Testing requirement 3 and 4](https://docs.google.com/document/d/1B6JXsguph6AGnO4h3u-URQCiN5Ozq9mUJek7eE6xBZI/edit?usp=sharing)
 
+# Software quality
 
+Appointment standard
 
+• The project follows the PEP 8 naming standard, the official standard of the Python community. This standard promotes the consistency and readability of the code.
 
+• Class names, such as FunctionalRequirementsAnalyzer, use PascalCase. Function and variable names, such as train_and_predict_churn_with_rf and df_model, use snake_case to improve readability.
 
+• The naming standard has been documented in the code through comments and in the general design of the project structure.
+
+Static code analysis
+
+• To ensure quality and adherence to the PEP 8 standard, the project uses Pylint as a static analysis tool.
+
+• The Pylint configuration has been adjusted to include the verification of variable naming conventions, the cyclomatic complexity of the functions and the length of the lines.
+
+• The justification for the use of Pylint lies in its ability to identify programming errors, detect 'smell' code and suggest refactoring that contribute to a cleaner and more maintainable code.
+
+Justification
+
+The adoption of these standards and tools is crucial for the project, since:
+
+• Improves code readability and maintainability: Allows developers to understand and modify code more efficiently.
+
+• Reduces errors: Early error detection through static analysis helps prevent production failures.
+
+• Facilitates collaboration: A consistent code allows multiple developers to work in a unified and productive way.
+
+• Increases the robustness of the model: By ensuring the quality of the code, the possibility of errors that may affect the logic of the Machine Learning model is minimized.
