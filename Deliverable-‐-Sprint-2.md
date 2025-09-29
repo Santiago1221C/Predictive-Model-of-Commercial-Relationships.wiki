@@ -1,18 +1,21 @@
-# Business Plan Scheme
+# Esquema del Plan de Negocios
+## Estrategia de Marketing y Ventas
+### Estrategia B2B
 
-## Marketing and Sales Strategy
+La estrategia B2B es la más conveniente en este caso, ya que el producto está dirigido exclusivamente a la empresa Grupo BIOS.
 
-## B2B Strategy
-The B2B strategy is the most convenient marketing strategy, because the product is going only to the company Grupo BIOS.
+### Definición de Valor y Posicionamiento
 
-### Value Definition and Posicioning
-**Key Benefit Identification:** The model predict churn at the company, so the key benefit is the increment of retention and client life value (CLV).
+**Identificación del Beneficio Clave:** El modelo predice la pérdida de clientes (churn) en la empresa, por lo tanto, el beneficio clave es el aumento en la retención de clientes y el valor del ciclo de vida del cliente (CLV).
 
-### Segmentation and Target Public
-Realizing that our client is Grupo BIOS, the platform would be addressed to a business. In this case, we have decided to make a B2B model, this is for:
+### Segmentación y Público Objetivo
 
-* Better performance.
-* Get better quality of images.
-* Market or production risks mitigation.
+Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigida a un negocio. En este caso, hemos decidido implementar un modelo B2B, esto se debe a:
+
+* Mejor rendimiento.
+
+* Obtener mejor calidad de imágenes.
+
+* Mitigación de riesgos de mercado o de producción.
 
  
