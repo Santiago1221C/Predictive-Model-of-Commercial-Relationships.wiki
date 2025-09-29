@@ -1,26 +1,18 @@
 # Business Plan Scheme
 
-# Marketing and Sales Strategy
+## Marketing and Sales Strategy
 
-## Objectives
+## B2B Strategy
+The B2B strategy is the most convenient marketing strategy, because the product is going only to the company Grupo BIOS.
 
-Digital Marketing based in posts on Social Media will be one of the most potential actions to make our product and services watched. Our objectives are:
+### Value Definition and Posicioning
+**Key Benefit Identification:** The model predict churn at the company, so the key benefit is the increment of retention and client life value (CLV).
 
-* Make visible our service like company and our product.
-* Increase the notoriety of the brand.
-* Show our value proposal.
-* Increase our client base.
+### Segmentation and Target Public
+Realizing that our client is Grupo BIOS, the platform would be addressed to a business. In this case, we have decided to make a B2B model, this is for:
 
-## Market Research
+* Better performance.
+* Get better quality of images.
+* Market or production risks mitigation.
 
-### Predictive Models are now in good position at global market, as they now have their own success cases. Here are some examples about the success cases:
-
-* **Voice Systems**: This systems are develop for increase loyalty in the employees, clients, recognizing and predicting the reasons about why the clients or employees get out of the companies who they are relationed.
-
-* **Digitalization of equipments**: This has been a strategy since the pandemic in 2020, where companies started to make diagnosises of employee experience, where incorporates different sources of internal and external voices and make prediction for each typology that enables understand the keys to work with each archtype and increase the satisfaction with the tools and the adaptation at digitalization process.
-
-* **Business Intelligence**: Predict the forms of delete or reduce the churn rate, founding the reasons of the high churn rate of the company.
-
-### Competitors: Has been the greatest companies with strong and robust predictive models, and their applications and services are so expensive.
-
-Our value proposal is low cost, more interaction with the client, and check the inflection points of risk, and make it opportunities to turns a satisfied client getting better in our services.
+ 
