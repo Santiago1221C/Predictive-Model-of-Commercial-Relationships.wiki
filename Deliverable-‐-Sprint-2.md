@@ -1,5 +1,5 @@
 # Esquema del Plan de Negocios
-## Estrategia de Marketing y Ventas
+## Sección 6: Estrategia de Marketing y Ventas
 ### Estrategia B2B
 
 La estrategia B2B es la más conveniente en este caso, ya que el producto está dirigido exclusivamente a la empresa Grupo BIOS.
