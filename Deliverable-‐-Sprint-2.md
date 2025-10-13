@@ -20,7 +20,7 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finanzas
 
-<img width="3251" height="1821" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
+<img width="3500" height="1821" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
 
 
 ## Explicación “Otras fuentes”
