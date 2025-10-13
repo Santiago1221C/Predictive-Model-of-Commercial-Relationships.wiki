@@ -20,8 +20,12 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finance
 
-<img width="3261" height="2241" alt="Diagrama-finanzas-punto 7 actualizado(1) drawio" src="https://github.com/user-attachments/assets/5c912475-bcb8-4648-9e71-c1c2fc96b15d" />
-##Explanation other sources
+<img width="3262" height="2241" alt="Diagrama-finanzas-punto 7 actualizado drawio (1)" src="https://github.com/user-attachments/assets/85f983dd-7525-4159-a986-15155ab3c387" />
+
+
+
+
+## Explanation other sources
 
 * Staff: This category refers to the need to finance specialized profiles that the core entrepreneurial team cannot fully cover, such as external biotechnology consultants, legal advisors for intellectual property matters, and technical staff for laboratory validations.
 
@@ -46,6 +50,10 @@ The external databases, in simpler terms, would include only basic economic indi
 * Technical Services: Funding is allocated to the hiring of accredited external laboratories to carry out quality testing, regulatory validations, and biosafety certifications that cannot be handled internally.
 
 * Trips: These funds are dedicated to participation in technical meetings, training sessions, and technology sector events in different regions, depending on where the predictive model is implemented. They also cover visits to clients or subsidiaries to adjust the model to specific regional conditions and to train Grupo BIOS staff in the use of the predictive tool.
+
+## Operating budget
+
+<img width="2042" height="2751" alt="p7-2 drawio" src="https://github.com/user-attachments/assets/0ae86a50-8090-41af-b376-26418bfd5719" />
 
 
 # Ceremonias
