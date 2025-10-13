@@ -52,7 +52,7 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 ## Operating budget
 
-<img width="2041" height="2452" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
+<img width="1841" height="2000" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
 
 
 
