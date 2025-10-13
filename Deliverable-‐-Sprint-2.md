@@ -20,7 +20,9 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finance
 
-<img width="3262" height="2241" alt="Diagrama-finanzas-punto 7 actualizado drawio (1)" src="https://github.com/user-attachments/assets/85f983dd-7525-4159-a986-15155ab3c387" />
+
+
+![punto7p2](https://github.com/user-attachments/assets/61129268-3849-4656-b8e0-7dc5702250fa)
 
 
 
