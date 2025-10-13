@@ -20,7 +20,7 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finanzas
 
-<img width="3500" height="1300" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
+<img width="3500" height="1100" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
 
 
 ## Explicación “Otras fuentes”
@@ -42,7 +42,7 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 * En cuanto a material bibliográfico: Acá hace referencia a informes históricos de desempeño comercial, protocolos de manejo y procesamiento de datos sensibles, y documentación sobre la estructura la segmentación y la naturaleza de las variables encriptadas. las bases de datos internas necesarias serían: la base histórica de ventas (cantidad, frecuencia, valor y tipo de producto comprado por cliente), la base de clientes del CRM (contactos, sector, historial de interacciones, reclamos y visitas comerciales), la base de facturación y pedidos (fechas, descuentos, medios de pago, devoluciones), la base de inventarios y disponibilidad de productos, y la base de metas y cumplimiento comercial por representante o zona.
  
-En cuanto a las bases de datos, las bases de datos internas serían: la base de ventas históricas (volumen, frecuencia y tipo de producto comprado), la base de facturación y pedidos (monto, fecha, descuentos y devoluciones), la base del CRM (información de contacto, reclamos, visitas comerciales y tipo de cliente) y la base de inventario (disponibilidad y rotación de productos). Las bases de datos externas, de forma simple, incluirían solo indicadores económicos básicos.
+En cuanto a las bases de datos, las bases de datos internas serían: la base de ventas históricas (volumen, frecuencia y tipo de producto comprado), la     base de facturación y pedidos (monto, fecha, descuentos y devoluciones), la base del CRM (información de contacto, reclamos, visitas comerciales y tipo de cliente) y la base de inventario (disponibilidad y rotación de productos). Las bases de datos externas, de forma simple, incluirían solo indicadores económicos básicos.
 
 * En cuanto a publicaciones, patentes o registros de software: Acá se cubren las tarifas de registro de propiedad intelectual, publicación de artículos en revistas internacionales de acceso abierto y la protección legal de desarrollos de software o biotecnología.
 
