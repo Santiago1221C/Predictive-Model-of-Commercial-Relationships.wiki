@@ -18,27 +18,35 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 * Mitigación de riesgos de mercado o de producción.
 
-# Sección 7: Finanzas
+# Section 7: Finance
 
-<img width="994" height="683" alt="image" src="https://github.com/user-attachments/assets/037469ce-8727-4628-bb59-e27395cef899" />
+<img width="3261" height="2241" alt="Diagrama-finanzas-punto 7 actualizado(1) drawio" src="https://github.com/user-attachments/assets/5c912475-bcb8-4648-9e71-c1c2fc96b15d" />
+##Explanation other sources
 
-* En cuanto al personal: Se debe a la necesidad de financiar perfiles especializados que el equipo emprendedor no puede cubrir del todo, como consultores externos en biotecnología, asesores legales para la parte de propiedad intelectual y personal técnico para validaciones en laboratorio.
- 
-* En cuanto a equipos: Aquí básicamente se contempla la cofinanciación o subsidios para adquisición de equipos y dispositivos de medición, los cuales son costosos y no pueden ser asumidos solo por el emprendedor.
+* Staff: This category refers to the need to finance specialized profiles that the core entrepreneurial team cannot fully cover, such as external biotechnology consultants, legal advisors for intellectual property matters, and technical staff for laboratory validations.
 
-* En cuanto a software: Se destina a licencias de programas especializados en bioinformática, análisis estadístico y gestión de datos de laboratorio, que son esenciales para el trabajo con datos genómicos y experimentales.
+* Equipment: This item includes co-financing or subsidies for the acquisition of laboratory and measurement equipment, which are often expensive and cannot be fully assumed by the entrepreneurial team alone.
 
-* En cuanto a materiales: Se justifican en la necesidad de adquirir insumos recurrentes como reactivos, kits de diagnóstico, medios de cultivo y material desechable, que si bien pueden cubrirse en parte con recursos propios.
+* Software: Resources in this category are allocated to the acquisition of licenses and technological services that support the development, training, and deployment of the predictive model. The main components include:
+-Python, as the main development language, with specialized libraries such as Scikit-learn, which is being implemented for this project.
+-Professional development environments like Anaconda Enterprise or JupyterHub, which enable collaborative cloud-based work.
+-Power BI Pro or Tableau Desktop for visualizing results and creating executive dashboards.
+-Google Cloud Platform (BigQuery, Vertex AI) or AWS SageMaker for managing and training large-scale predictive models.
 
-* En cuanto a salidas de campo: Se piensa destinar a cubrir transporte, hospedaje y logística de desplazamientos necesarios para la toma de muestras en fincas o granjas aliadas, así como para visitas técnicas de validación.
+* Materials: This section includes the acquisition of recurring laboratory supplies such as reagents, diagnostic kits, culture media, and disposable materials. While some of these can be covered with internal resources, external funding helps ensure a consistent supply.
 
-* En cuanto a material bibliográfico: Acá corresponde al acceso a literatura científica, revistas indexadas y bases de datos especializadas que requieren suscripciones de alto costo.
+* Fieldtrips: These funds are intended to cover transportation, lodging, and logistics costs associated with field visits for sample collection at partner farms or production sites, as well as for technical validation visits.
 
-* En cuanto a publicaciones, patentes o registros de software: Acá se cubren las tarifas de registro de propiedad intelectual, publicación de artículos en revistas internacionales de acceso abierto y la protección legal de desarrollos de software o biotecnología.
+* Bibliographic Material: This includes access to historical performance reports, data handling and processing protocols, and documentation related to the structure, segmentation, and nature of encrypted variables.
+The internal databases required include: the historical sales database (quantity, frequency, value, and type of product purchased per client), the CRM database (contacts, sector, interaction history, claims, and commercial visits), the billing and orders database (dates, discounts, payment methods, and returns), the inventory and product availability database, and the commercial performance database by sales representative or region.
+The external databases, in simpler terms, would include only basic economic indicators (such as inflation or exchange rates) relevant to purchasing behavior.
 
-* En cuanto a servicios técnicos: Se requiere contratar laboratorios externos acreditados para realizar pruebas de calidad, validaciones normativas y certificaciones de bioseguridad que no pueden asumirse internamente.
+* Publications, Patents, and Software Registrations: This includes fees related to intellectual property registration, publication of research articles in open-access international journals, and the legal protection of software or biotechnology developments.
 
-* En cuanto a viajes: Se ha determinado que los viajes no van dentro de este proyecto en la parte de las finanzas.
+* Technical Services: Funding is allocated to the hiring of accredited external laboratories to carry out quality testing, regulatory validations, and biosafety certifications that cannot be handled internally.
+
+* Trips: These funds are dedicated to participation in technical meetings, training sessions, and technology sector events in different regions, depending on where the predictive model is implemented. They also cover visits to clients or subsidiaries to adjust the model to specific regional conditions and to train Grupo BIOS staff in the use of the predictive tool.
+
 
 # Ceremonias
 
