@@ -20,7 +20,7 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finanzas
 
-<img width="500" height="550" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
+<img width="500" height="500" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
 
 
 ## Explicación “Otras fuentes”
@@ -52,7 +52,7 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 ## Presupuesto de la operación
 
-<img width="1841" height="2000" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
+<img width="500" height="500" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
 
 ## Proyección del primer año
 
