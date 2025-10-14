@@ -112,20 +112,7 @@ Estas pruebas permitirán validar si la interfaz es intuitiva, si las funcionali
 
 ## 5. Criterios de evaluación
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Criterio | Indicador | Meta esperada
--- | -- | --
-Eficiencia | Tiempo promedio por tarea | < 2 minutos
-Eficacia | % de tareas completadas con éxito | ≥ 90 %
-Errores | Fallos críticos o pasos innecesarios | < 3 por sesión
-Satisfacción | Calificación del usuario (escala 1–5) | ≥ 4
-Aprendizaje | Porcentaje de usuarios sin ayuda | ≥ 80 %
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+![Criterios de Evaluacion Tabla](https://github.com/user-attachments/assets/497e1927-11e4-439c-877e-4a6d92ff5add)
 
 ## 6. Método
 
