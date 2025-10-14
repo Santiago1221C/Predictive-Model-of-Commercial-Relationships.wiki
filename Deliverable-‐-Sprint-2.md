@@ -50,10 +50,13 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 * En cuanto a viajes: Los recursos se destinan a la participación en reuniones técnicas, capacitaciones o eventos del sector tecnológico en distintas regiones, según la zona donde se implemente el modelo. También se destinan a visitas a clientes o filiales para ajustar el modelo a condiciones específicas de cada región y posibles capacitaciones al personal de Grupo BIOS en el uso de la herramienta predictiva.
 
-## Operating budget
+## Presupuesto de la operación
 
 <img width="1841" height="2000" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
 
+## Proyección del primer año
+
+<img width="427" height="282" alt="image" src="https://github.com/user-attachments/assets/7def2c44-05ea-44c5-bbcb-02e673eeeacb" />
 
 
 # Ceremonias
@@ -61,4 +64,5 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 <img width="943" height="495" alt="image" src="https://github.com/user-attachments/assets/6873fac2-241b-48fe-9217-1635d5fc9ac2" />
 
 <img width="1915" height="1004" alt="Captura de pantalla 2025-09-29 163034" src="https://github.com/user-attachments/assets/8ad4c13d-a3a1-4667-9c3d-d6868513c2fe" />
+
 
