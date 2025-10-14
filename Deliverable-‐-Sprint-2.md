@@ -61,7 +61,7 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 # Ceremonias
 
-<img width="943" height="495" alt="image" src="https://github.com/user-attachments/assets/6873fac2-241b-48fe-9217-1635d5fc9ac2" />
+<img width="450" height="285" alt="image" src="https://github.com/user-attachments/assets/6873fac2-241b-48fe-9217-1635d5fc9ac2" />
 
 <img width="1915" height="1004" alt="Captura de pantalla 2025-09-29 163034" src="https://github.com/user-attachments/assets/8ad4c13d-a3a1-4667-9c3d-d6868513c2fe" />
 
