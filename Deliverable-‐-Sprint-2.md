@@ -56,7 +56,7 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 ## Proyección del primer año
 
-<img width="427" height="282" alt="image" src="https://github.com/user-attachments/assets/7def2c44-05ea-44c5-bbcb-02e673eeeacb" />
+<img width="450" height="282" alt="image" src="https://github.com/user-attachments/assets/7def2c44-05ea-44c5-bbcb-02e673eeeacb" />
 
 
 # Ceremonias
