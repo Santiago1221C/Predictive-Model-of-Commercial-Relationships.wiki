@@ -65,4 +65,71 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 <img width="600" height="400" alt="Captura de pantalla 2025-09-29 163034" src="https://github.com/user-attachments/assets/8ad4c13d-a3a1-4667-9c3d-d6868513c2fe" />
 
+# Sección 8: Protocolo de Pruebas de Usabilidad (Planeación)
 
+El propósito de las pruebas de usabilidad es evaluar la facilidad de uso, comprensión y eficiencia de la plataforma predictiva para los usuarios finales —principalmente Gerentes Comerciales y Regionales— antes de su despliegue final.
+Estas pruebas permitirán validar si la interfaz es intuitiva, si las funcionalidades principales son entendidas sin asistencia y si la experiencia general satisface las necesidades de los usuarios.
+
+## 1. Participantes
+
+* Perfil: Gerentes Comerciales / Regionales y analistas de ventas.
+
+* Cantidad estimada: 4 a 6 usuarios.
+
+* Nivel técnico: Medio (uso habitual de herramientas analíticas como Excel o Power BI).
+
+## 2. Tareas principales
+
+* Cargar un archivo CSV con datos de compras de clientes.
+
+* Ejecutar el entrenamiento o actualización del modelo de predicción.
+
+* Visualizar el dashboard con los niveles de riesgo (alto, medio, bajo).
+
+* Filtrar los clientes con alto riesgo y analizar su gráfica de evolución de compras.
+
+* Descargar o visualizar un reporte resumen de los resultados.
+
+## 3. Hipótesis
+
+* Los usuarios podrán realizar las tareas sin asistencia en menos de 10 minutos.
+
+* El dashboard y las visualizaciones serán comprendidos sin entrenamiento previo.
+
+* Los niveles de riesgo facilitarán la priorización de clientes y la toma de decisiones.
+
+* El proceso de carga y procesamiento de datos será percibido como claro y rápido.
+
+## 4. Preguntas de investigación
+
+* ¿La interfaz y los indicadores de riesgo son comprendidos correctamente?
+
+* ¿Existen dificultades al cargar los archivos o ejecutar el modelo?
+
+* ¿Las visualizaciones y colores de riesgo ayudan a interpretar los resultados?
+
+* ¿El flujo de interacción es intuitivo para el usuario final?
+
+## 5. Criterios de evaluación
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Criterio | Indicador | Meta esperada
+-- | -- | --
+Eficiencia | Tiempo promedio por tarea | < 2 minutos
+Eficacia | % de tareas completadas con éxito | ≥ 90 %
+Errores | Fallos críticos o pasos innecesarios | < 3 por sesión
+Satisfacción | Calificación del usuario (escala 1–5) | ≥ 4
+Aprendizaje | Porcentaje de usuarios sin ayuda | ≥ 80 %
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+## 6. Método
+
+Las pruebas serán moderadas, con observador y registro de pantalla.
+Duración estimada: 20–30 minutos por participante.
+Las métricas se recopilarán en una hoja de observación.
+La ejecución de las pruebas está programada para el Sprint 3.
