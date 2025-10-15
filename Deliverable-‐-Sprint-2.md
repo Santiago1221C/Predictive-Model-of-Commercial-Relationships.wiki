@@ -20,7 +20,8 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finanzas
 
-<img width="600" height="500" alt="estaes drawio" src="https://github.com/user-attachments/assets/de8b4af0-7316-462e-9d7e-820e31e7110a" />
+
+<img width="650" height="550" alt="esteestabueno drawio" src="https://github.com/user-attachments/assets/dbba9796-5380-4cb6-a6ad-9a1df42be66c" />
 
 
 
