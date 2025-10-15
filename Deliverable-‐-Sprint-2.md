@@ -27,7 +27,7 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 ## Explicación “Otras fuentes”
 
-* En cuanto al personal: Se debe a la necesidad de financiar perfiles especializados que el equipo emprendedor no puede cubrir del todo, como consultores externos en biotecnología, asesores legales para la parte de propiedad intelectual y personal técnico para validaciones en laboratorio. 
+* En cuanto al personal: Se debe a la necesidad de financiar perfiles especializados que el equipo emprendedor no puede cubrir del todo, como consultores externos en biotecnología, asesores legales para la parte de propiedad intelectual y personal técnico para validaciones.
 
 * En cuanto a equipos: Aquí básicamente se contempla la cofinanciación o subsidios para adquisición de equipos y dispositivos de medición, los cuales son costosos y no pueden ser asumidos solo por el emprendedor.
 
