@@ -20,7 +20,8 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 
 # Section 7: Finanzas
 
-<img width="600" height="500" alt="p7-1 drawio" src="https://github.com/user-attachments/assets/acab8f7a-c556-4cba-aea0-36b79cdd35e6" />
+<img width="600" height="500" alt="estaes drawio" src="https://github.com/user-attachments/assets/de8b4af0-7316-462e-9d7e-820e31e7110a" />
+
 
 
 ## Explicación “Otras fuentes”
@@ -36,9 +37,9 @@ Teniendo en cuenta que nuestro cliente es Grupo BIOS, la plataforma está dirigi
 -Google Cloud Platform (BigQuery, Vertex AI) o AWS SageMaker para la gestión y entrenamiento de modelos a gran escala.
 
 
-* En cuanto a materiales: Se justifican en la necesidad de adquirir insumos recurrentes como reactivos, kits de diagnóstico, medios de cultivo y material desechable, que si bien pueden cubrirse en parte con recursos propios
+* En cuanto a materiales: Se requieren insumos recurrentes relacionados con el procesamiento y análisis de datos, tales como licencias de software especializado, servicios en la nube (en este caso se pensó en conexcol cloud el cual brinda servicios de nube privada), almacenamiento de información, y herramientas computacionales requeridas para el desarrollo, entrenamiento y validación del modelo predictivo. 
 
-* En cuanto a salidas de campo: Se piensa destinar a cubrir transporte, hospedaje y logística de desplazamientos necesarios para la toma de muestras en fincas o granjas aliadas, así como para visitas técnicas de validación.
+* En cuanto a salidas de campo: : No se contemplan salidas de campo, ya que el desarrollo del modelo predictivo se realizará con base a   datos históricas y registros digitales suministrados por la empresa. Las actividades de validación y análisis se llevarán a cabo de forma interna mediante herramientas computacionales y entornos virtuales.
 
 * En cuanto a material bibliográfico: Acá hace referencia a informes históricos de desempeño comercial, protocolos de manejo y procesamiento de datos sensibles, y documentación sobre la estructura la segmentación y la naturaleza de las variables encriptadas. las bases de datos internas necesarias serían: la base histórica de ventas (cantidad, frecuencia, valor y tipo de producto comprado por cliente), la base de clientes del CRM (contactos, sector, historial de interacciones, reclamos y visitas comerciales), la base de facturación y pedidos (fechas, descuentos, medios de pago, devoluciones), la base de inventarios y disponibilidad de productos, y la base de metas y cumplimiento comercial por representante o zona.
  
@@ -48,11 +49,13 @@ En cuanto a las bases de datos, las bases de datos internas serían: la base de 
 
 * En cuanto a servicios técnicos: Se requiere contratar laboratorios externos acreditados para realizar pruebas de calidad, validaciones normativas y certificaciones de bioseguridad que no pueden asumirse internamente.
 
-* En cuanto a viajes: Los recursos se destinan a la participación en reuniones técnicas, capacitaciones o eventos del sector tecnológico en distintas regiones, según la zona donde se implemente el modelo. También se destinan a visitas a clientes o filiales para ajustar el modelo a condiciones específicas de cada región y posibles capacitaciones al personal de Grupo BIOS en el uso de la herramienta predictiva.
+* En cuanto a viajes: No se contemplan viajes, dado que el desarrollo del modelo predictivo no requiere desplazamientos, ya que el trabajo se basa en el análisis de datos y procesamiento computacional.
 
 ## Presupuesto de la operación
 
 <img width="500" height="500" alt="CFYCV drawio" src="https://github.com/user-attachments/assets/cf8cac23-20bc-4c7e-90eb-2704b2d97ea3" />
+
+* NOTA: En cuanto a la nube la opción contemplada es conexcol cloud, específicamente el plan PPC de nivel 3.
 
 ## Proyección del primer año
 
