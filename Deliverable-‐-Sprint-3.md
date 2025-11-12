@@ -7,30 +7,32 @@
 Aplicación de tareas:
 Se aplicaron todas las tareas definidas en el protocolo del Sprint 2, ajustadas al estado actual del sistema. Las tareas ejecutadas fueron:
 
-Cargar un archivo CSV con datos de clientes.
+* Cargar un archivo CSV con datos de clientes.
 
-Entrenar y predecir usando el modelo de predicción.
+* Entrenar y predecir usando el modelo de predicción.
 
-Visualizar el dashboard con los niveles de riesgo.
+* Visualizar el dashboard con los niveles de riesgo.
 
-Filtrar los clientes con alto riesgo y revisar su evolución de compras.
+* Filtrar los clientes con alto riesgo y revisar su evolución de compras.
 
-Visualizar el reporte resumen.
+* Visualizar el reporte resumen.
+
 Cada participante realizó las tareas individualmente con acompañamiento de un observador.
 
 Participantes:
 Las pruebas se realizaron con 4 usuarios sin conocimientos previos del proyecto. Los participantes eran personas comunes con experiencia básica en el uso de aplicaciones web (como subir archivos o interpretar gráficos simples). El objetivo fue evaluar si alguien ajeno al desarrollo podía comprender y usar la interfaz sin asistencia.
 
 Preguntas de seguimiento:
+
 Durante las pruebas se realizaron preguntas basadas en el protocolo, enfocadas en:
 
-Qué tan clara resultaba la interfaz.
+* Qué tan clara resultaba la interfaz.
 
-Si comprendían el significado de los colores e indicadores.
+* Si comprendían el significado de los colores e indicadores.
 
-Qué tan fácil resultaba realizar cada tarea.
+* Qué tan fácil resultaba realizar cada tarea.
 
-Qué tan útil consideraban la información mostrada.
+* Qué tan útil consideraban la información mostrada.
 
 ## 2. Resultados
 
