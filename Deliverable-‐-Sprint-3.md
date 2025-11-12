@@ -1,5 +1,6 @@
 # Manual de Usuario
 
+
 # Resultados de Pruebas de Usabilidad
 
 ## 1. Ejecución del protocolo
