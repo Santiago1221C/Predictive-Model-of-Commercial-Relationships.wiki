@@ -1,2 +1,72 @@
 # Manual de Usuario
 
+# Resultados de Pruebas de Usabilidad
+
+## 1. Ejecución del protocolo
+
+Aplicación de tareas:
+Se aplicaron todas las tareas definidas en el protocolo del Sprint 2, ajustadas al estado actual del sistema. Las tareas ejecutadas fueron:
+
+Cargar un archivo CSV con datos de clientes.
+
+Entrenar y predecir usando el modelo de predicción.
+
+Visualizar el dashboard con los niveles de riesgo.
+
+Filtrar los clientes con alto riesgo y revisar su evolución de compras.
+
+Visualizar el reporte resumen.
+Cada participante realizó las tareas individualmente con acompañamiento de un observador.
+
+Participantes:
+Las pruebas se realizaron con 4 usuarios sin conocimientos previos del proyecto. Los participantes eran personas comunes con experiencia básica en el uso de aplicaciones web (como subir archivos o interpretar gráficos simples). El objetivo fue evaluar si alguien ajeno al desarrollo podía comprender y usar la interfaz sin asistencia.
+
+Preguntas de seguimiento:
+Durante las pruebas se realizaron preguntas basadas en el protocolo, enfocadas en:
+
+Qué tan clara resultaba la interfaz.
+
+Si comprendían el significado de los colores e indicadores.
+
+Qué tan fácil resultaba realizar cada tarea.
+
+Qué tan útil consideraban la información mostrada.
+
+## 2. Resultados
+
+            Criterio                   | Resultado promedio |                     Observaciones
+
+                  --                   |       --           |                         --
+
+Eficiencia (tiempo promedio por tarea) | 1 min/tarea      | La carga del archivo CSV fue la tarea más lenta (2.5 min promedio).
+
+Eficacia (% tareas completadas)        | 90 %               | Un usuario tuvo problemas con un formato de archivo incorrecto.
+
+Errores promedio por sesión            | 1.6                | Errores menores al interpretar algunos gráficos o usar filtros.
+
+Satisfacción (escala 1–5)              | 4.4                | Valoraron positivamente la simplicidad de la interfaz.
+
+Aprendizaje (autonomía)                | 100 %              | Todos completaron las tareas sin ayuda directa.
+
+
+## 3. Análisis de resultados
+
+* Los usuarios sin conocimiento previo lograron comprender la interfaz de forma intuitiva.
+
+* Las gráficas y los colores de riesgo fueron considerados claros, aunque algunos mencionaron que los indicadores podrían tener etiquetas más visibles.
+
+* Se sugirió resaltar más los clientes en alto riesgo para hacerlos más evidentes en la visualización.
+
+
+
+## 4. Conclusiones
+
+* El sistema presentó una buena experiencia general de uso, incluso para usuarios no técnicos.
+
+* No se detectaron errores graves ni fallos de navegación.
+
+* Los ajustes recomendados son de baja complejidad y pueden implementarse antes de la entrega final:
+
+* Aumentar el contraste o visibilidad de los indicadores de riesgo en el dashboard.
+
+En conclusión, el sistema es usable, comprensible y funcional, cumpliendo con los objetivos del Sprint 3. No se requiere planear un Sprint 4 adicional para correcciones mayores.
