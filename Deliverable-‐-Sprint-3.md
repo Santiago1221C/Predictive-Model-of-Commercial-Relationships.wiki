@@ -40,7 +40,7 @@ Durante las pruebas se realizaron preguntas basadas en el protocolo, enfocadas e
 |---------------|------------------------|--------------------|
 | **Eficiencia (tiempo promedio por tarea)** | 1 min/tarea | La carga del archivo CSV fue la tarea más lenta (2.5 min promedio). |
 | **Eficacia (% de tareas completadas)** | 90 % | Un usuario tuvo problemas con un formato de archivo incorrecto. |
-| **Errores promedio por sesión** | 1.6 | Errores menores al interpretar algunos gráficos o usar filtros. |
+| **Errores promedio por sesión** | 1 | Errores menores al interpretar algunos gráficos o usar filtros. |
 | **Satisfacción (escala 1–5)** | 4.4 | Valoraron positivamente la simplicidad de la interfaz. |
 | **Aprendizaje (autonomía)** | 100 % | Todos completaron las tareas sin ayuda directa. |
 
