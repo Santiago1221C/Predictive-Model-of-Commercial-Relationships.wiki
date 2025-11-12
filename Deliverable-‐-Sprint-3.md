@@ -65,4 +65,4 @@ Durante las pruebas se realizaron preguntas basadas en el protocolo, enfocadas e
 
 * Aumentar el contraste o visibilidad de los indicadores de riesgo en el dashboard.
 
-En conclusión, el sistema es usable, comprensible y funcional, cumpliendo con los objetivos del Sprint 3. No se requiere planear un Sprint 4 adicional para correcciones mayores.
+En conclusión, el sistema es usable, comprensible y funcional, cumpliendo con los objetivos del Sprint 3.
