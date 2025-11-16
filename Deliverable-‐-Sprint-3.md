@@ -10,6 +10,12 @@ Documento de Word
 
 **Privacidad y Seguridad en los datos:** Los datos muchas veces están expuestos al internet, que pueden ser extraídos por empresas o personas con una mala intención de robar los datos.
 
+**Preocupaciones y Limitaciones:** Con un modelo predictivo, hay preocupaciones como el tratamiento de datos personales y la ética profesional.
+
+# Beneficios
+
+**Prevenir la pérdida de clientes:** El análisis predictivo le ayuda a identificar a los clientes en riesgo e implementar estrategias para retenerlos. Al comprender los factores comunes que provocan la pérdida de clientes , como un servicio deficiente o una baja interacción, puede fidelizarlos de forma proactiva.
+
 # Actualización Modelo de Negocio
 
 La estrategia B2B es la más conveniente en este caso, ya que el producto está dirigido exclusivamente a la empresa Grupo BIOS. Nuestro modelo de negocio será un SaaS, con un cobro fijo por el uso de la plataforma y un cobro adicional por si se necesita añadir una cantidad más de volumen de datos.
