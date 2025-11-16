@@ -2,6 +2,14 @@
 
 Documento de Word
 
+# Riesgos
+
+**Caída en la nube:** Al estar desplegada la aplicación, un riesgo al que está expuesta la aplicación es que se caiga la nube en la que esté desplegada la aplicación web.
+
+**Calidad y Precisión en los datos:** No se puede garantizar la precisión en los datos al 100% si la compañía no da el historial completo necesario de los datos.
+
+**Privacidad y Seguridad en los datos:** Los datos muchas veces están expuestos al internet, que pueden ser extraídos por empresas o personas con una mala intención de robar los datos.
+
 # Actualización Modelo de Negocio
 
 La estrategia B2B es la más conveniente en este caso, ya que el producto está dirigido exclusivamente a la empresa Grupo BIOS. Nuestro modelo de negocio será un SaaS, con un cobro fijo por el uso de la plataforma y un cobro adicional por si se necesita añadir una cantidad más de volumen de datos.
