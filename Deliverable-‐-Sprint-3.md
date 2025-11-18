@@ -14,7 +14,11 @@ Documento de Word
 
 # Beneficios
 
-**Prevenir la pérdida de clientes:** El análisis predictivo le ayuda a identificar a los clientes en riesgo e implementar estrategias para retenerlos. Al comprender los factores comunes que provocan la pérdida de clientes , como un servicio deficiente o una baja interacción, puede fidelizarlos de forma proactiva.
+* **Prevenir la pérdida de clientes:** El análisis predictivo le ayuda a identificar a los clientes en riesgo e implementar estrategias para retenerlos. Al comprender los factores comunes que provocan la pérdida de clientes , como un servicio deficiente o una baja interacción, puede fidelizarlos de forma proactiva.
+
+* La aplicación recoge en un solo lugar datos de clientes, históricos y predicciones.
+
+* No es necesario manipular múltiples hojas de Excel o sistemas aislados.
 
 # Actualización Modelo de Negocio
 
