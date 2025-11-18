@@ -4,13 +4,13 @@ Documento de Word
 
 # Riesgos
 
-**Caída en la nube:** Al estar desplegada la aplicación, un riesgo al que está expuesta la aplicación es que se caiga la nube en la que esté desplegada la aplicación web.
+* **Caída en la nube:** Al estar desplegada la aplicación, un riesgo al que está expuesta la aplicación es que se caiga la nube en la que esté desplegada la aplicación web.
 
-**Calidad y Precisión en los datos:** No se puede garantizar la precisión en los datos al 100% si la compañía no da el historial completo necesario de los datos.
+* **Calidad y Precisión en los datos:** No se puede garantizar la precisión en los datos al 100% si la compañía no da el historial completo necesario de los datos.
 
-**Privacidad y Seguridad en los datos:** Los datos muchas veces están expuestos al internet, que pueden ser extraídos por empresas o personas con una mala intención de robar los datos.
+* **Privacidad y Seguridad en los datos:** Los datos muchas veces están expuestos al internet, que pueden ser extraídos por empresas o personas con una mala intención de robar los datos.
 
-**Preocupaciones y Limitaciones:** Con un modelo predictivo, hay preocupaciones como el tratamiento de datos personales y la ética profesional.
+* **Preocupaciones y Limitaciones:** Con un modelo predictivo, hay preocupaciones como el tratamiento de datos personales y la ética profesional.
 
 # Beneficios
 
