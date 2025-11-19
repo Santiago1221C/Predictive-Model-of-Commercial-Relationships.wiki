@@ -1,6 +1,6 @@
 # Manual de Usuario
 
-Documento de Word
+[Manual de Usuario Plataforma Modelo Predictivo BIOS.docx](https://github.com/user-attachments/files/23619011/Manual.de.Usuario.Plataforma.Modelo.Predictivo.BIOS.docx)
 
 # Riesgos
 
