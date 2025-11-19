@@ -24,6 +24,8 @@
 
 La estrategia B2B es la más conveniente en este caso, ya que el producto está dirigido exclusivamente a la empresa Grupo BIOS. Nuestro modelo de negocio será un SaaS, con un cobro fijo por el uso de la plataforma y un cobro adicional por si se necesita añadir una cantidad más de volumen de datos.
 
+Nuestro plan de negocios es una aplicación con un modelo predictivo, que en este momento se puede vender como servicio. Esta plataforma al ser de uso 100% académico no se podrá utilizar para uso operativo, sin embargo, esta plataforma se podrá utilizar para ese fin y se podrá integrar para esos usos.
+
 # Resultados de Pruebas de Usabilidad
 
 ## 1. Ejecución del protocolo
